@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunny Coffee | Bootstrap Landing</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Sunny Coffee</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Перемкнути навігацію">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Головна</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Про нас</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#advantages">Переваги</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Меню</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#video">Відео</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacts">Контакти</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section d-flex align-items-center">
+        <div class="container text-center">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 animate fade-up">
+                    <h1 class="display-4 fw-bold mb-3">Ароматна кава щодня</h1>
+                    <p class="lead mb-4">
+                        Sunny Coffee — це сучасна кав’ярня з затишною атмосферою, смачними десертами
+                        та якісною кавою для гарного початку дня.
+                    </p>
+                    <a href="#menu" class="btn btn-coffee btn-lg px-4">Переглянути меню</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="py-5 section-light">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6 animate fade-left">
+                        <h2 class="fw-bold mb-3">Про нашу кав’ярню</h2>
+                        <p>
+                            Цей навчальний макет створений засобами HTML5, CSS3 та Bootstrap.
+                            Сторінка має адаптивну структуру, коректно відображається на різних пристроях
+                            та містить приклади анімованих елементів.
+                        </p>
+                        <p>
+                            При верстанні використано Bootstrap-сітку, готові класи для відступів,
+                            навігації, кнопок і карток, що значно пришвидшує розробку адаптивних сторінок.
+                        </p>
+                    </div>
+                    <div class="col-lg-6 animate fade-right">
+                        <div class="info-box shadow-sm">
+                            <h3 class="h4 mb-3">Особливості макета</h3>
+                            <ul class="mb-0">
+                                <li>адаптивна Bootstrap-сітка</li>
+                                <li>фіксована верхня навігація</li>
+                                <li>анімація появи окремих блоків</li>
+                                <li>семантична структура HTML5</li>
+                                <li>вбудоване відео з YouTube</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="advantages" class="py-5 section-accent">
+            <div class="container">
+                <div class="text-center mb-5 animate fade-up">
+                    <h2 class="fw-bold">Наші переваги</h2>
+                    <p class="text-muted">Основні переваги кав’ярні, представлені у вигляді адаптивних карток.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4 animate fade-up delay-1">
+                        <article class="card h-100 border-0 shadow-sm card-hover">
+                            <div class="card-body text-center p-4">
+                                <h3 class="h4 mb-3">Свіжа кава</h3>
+                                <p class="mb-0">Ми використовуємо якісні зерна та сучасне обладнання для приготування напоїв.</p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 animate fade-up delay-2">
+                        <article class="card h-100 border-0 shadow-sm card-hover">
+                            <div class="card-body text-center p-4">
+                                <h3 class="h4 mb-3">Смачні десерти</h3>
+                                <p class="mb-0">У меню представлені популярні десерти, які добре поєднуються з кавовими напоями.</p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 animate fade-up delay-3">
+                        <article class="card h-100 border-0 shadow-sm card-hover">
+                            <div class="card-body text-center p-4">
+                                <h3 class="h4 mb-3">Затишна атмосфера</h3>
+                                <p class="mb-0">Простір оформлено так, щоб відвідувачі могли комфортно відпочити або попрацювати.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="py-5 section-light">
+            <div class="container">
+                <div class="text-center mb-5 animate fade-up">
+                    <h2 class="fw-bold">Популярні позиції меню</h2>
+                    <p class="text-muted">Приклади товарних карток, які добре адаптуються до різних розмірів екрана.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-sm-6 col-lg-4 animate zoom-in delay-1">
+                        <div class="card h-100 shadow-sm border-0 card-hover">
+                            <div class="card-body">
+                                <h3 class="h4">Еспресо</h3>
+                                <p>Класичний міцний напій з насиченим ароматом та збалансованим смаком.</p>
+                                <p class="fw-bold mb-0">55 грн</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 animate zoom-in delay-2">
+                        <div class="card h-100 shadow-sm border-0 card-hover">
+                            <div class="card-body">
+                                <h3 class="h4">Капучино</h3>
+                                <p>Популярний напій на основі еспресо з ніжною молочною пінкою.</p>
+                                <p class="fw-bold mb-0">75 грн</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 animate zoom-in delay-3">
+                        <div class="card h-100 shadow-sm border-0 card-hover">
+                            <div class="card-body">
+                                <h3 class="h4">Чизкейк</h3>
+                                <p>Ніжний десерт, який чудово доповнює гарячу каву або чай.</p>
+                                <p class="fw-bold mb-0">95 грн</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="video" class="py-5 section-video">
+            <div class="container">
+                <div class="text-center mb-4 animate fade-up">
+                    <h2 class="fw-bold">Відео про приготування кави</h2>
+                    <p>Для прикладу вбудовано схоже відео з YouTube.</p>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 animate fade-up delay-2">
+                        <div class="ratio ratio-16x9 shadow rounded overflow-hidden">
+                            <iframe
+                                src="https://www.youtube.com/embed/j6VlT_jUVPc"
+                                title="Відео про каву"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="py-5 section-light">
+            <div class="container">
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-6 animate fade-left">
+                        <div class="contact-box h-100 shadow-sm">
+                            <h2 class="fw-bold mb-3">Контакти</h2>
+                            <p><strong>Адреса:</strong> м. Київ, вул. Центральна, 10</p>
+                            <p><strong>Телефон:</strong> +380 67 123 45 67</p>
+                            <p><strong>Email:</strong> sunnycoffee@example.com</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 animate fade-right">
+                        <div class="contact-box h-100 shadow-sm">
+                            <h2 class="fw-bold mb-3">Графік роботи</h2>
+                            <p><strong>Понеділок – П’ятниця:</strong> 08:00 – 21:00</p>
+                            <p><strong>Субота:</strong> 09:00 – 22:00</p>
+                            <p><strong>Неділя:</strong> 09:00 – 20:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4 text-center custom-footer">
+        <div class="container">
+            <p class="mb-0">© 2026 Sunny Coffee. Навчальний макет на Bootstrap.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const animatedItems = document.querySelectorAll('.animate');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, {
+            threshold: 0.2
+        });
+
+        animatedItems.forEach((item) => {
+            observer.observe(item);
+        });
+    </script>
+</body>
+</html>
